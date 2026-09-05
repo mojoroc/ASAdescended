@@ -1,0 +1,99 @@
+{
+	"WBUI2":
+	{
+		"settings":
+		{
+			"openbutton": 0,
+			"hideicon": false,
+			"hideiconafter": 60,
+			"iconurl": "https://www.dropbox.com/scl/fi/d3103gtcjb8jozbqjkr4o/JustLogo-50NB.png?rlkey=0w7uafsn54fp8svh2rvfskaxt&raw=1",
+			"disableicontext": false,
+			"iconposition": 0,
+			"icontextcolor": 0,
+			"openonstart": true,
+			"openonstartonlynewplayers": true,
+			"updateinterval": 12
+		},
+		"tabs": [
+			{
+				"layout": 1,
+				"buttontext": "Welcome",
+				"imageurl": "https://i.imgur.com/",
+				"content": [
+					{
+						"title": "Welcome to the Thors Hammer Gaming (THG) boosted Dino Overhaul cluster!",
+						"text": "Thank you for joining the THG Ark Ascended cluster!\r\n\r\nOur goal for the cluster is to make a fun gaming experience for all, but especially for those who usually play ONLY on PVE servers, but can now dabble with some PVP without any real downside. So for all those who have played on THG servers in the past, this cluster is NOT geared towards hardcore PVPers - instead, everyone can now build up on PVE servers and then transfer to the fiber PVP maps for some light-hearted (hopefully) PVP. Seasoned PVPers are still welcome, but should expect a different experience.\r\n\r\nPlease take a moment to review the cluster Rules in the second tab above, and the other tabs should all be valuable, especially for those new to the Dino Overhaul mod.\r\n\r\nNOTE: you can always bring up this window in the future using your [F1] key. Also, the shop can be reached using the [F3] key. And lastly, check other important links on the buttons down below for things like Discord, THG website, etc."
+					}
+				]
+			},
+			{
+				"layout": 3,
+				"buttontext": "Rules",
+				"imageurl": "https://i.imgur.com/",
+				"content": [
+					{
+						"title": "General Rules",
+						"text": "Our rules are fairly simple and common sense:\r\n* Don't be toxic\r\n* Don't cheat (hack, mesh build, dupe, etc.)\r\n* Treat others how you would like to be treated\r\n* Remove FOBs / taming structures when done raiding or taming\r\n* Do not have more than 30 tames out at any point (cryo the rest)\r\n* Don't advertise or discuss other servers\r\n* If your stuff causes too much lag, an admin will likely just wipe it\r\n\r\nPossible Consequences:\r\n* Admin discretion rules the day and is final\r\n* Permanent bans\r\n* Temporary bans\r\n* Wiped structures and/or dinos\r\n* Letting wronged players loose in your base for 30 minutes\r\n"
+					},
+					{
+						"title": "PVE Restrictions",
+						"text": "A few additional rules for PVE servers:\r\n* One base per person per map\r\n* Don't build in or block artifact caves\r\n* Don't use boss summons near someone else's base"
+					},
+					{
+						"title": "PVP Restrictions",
+						"text": "A few additional rules for PVP servers:\r\n* Don't use indestructible structures to block entrance to your base\r\n* Don't cage / handcuff / imprison players for more than 1 hour\r\n* Absolutely no mesh attacks with dinos\r\n* No more than 10 tames at once for raiding"
+					}
+				]
+			},
+			{
+				"layout": 4,
+				"buttontext": "Supporter Tiers",
+				"imageurl": "",
+				"content": [
+					{
+						"title": "Standard",
+						"text": "Most folks will be here and can enjoy everything the cluster has to offer:\r\n* Earn 2 shop tokens per hour played"
+					},
+					{
+						"title": "Bronze",
+						"text": "By constributing $5 / month, you will get the following:\r\n* Earn 4 shop tokens per hour played\r\n* Access to more kits and stuff in the shop\r\n* Priority login if server pop limit is reached"
+					},
+					{
+						"title": "Silver",
+						"text": "By contributing $10 / month, you will get the following:\r\n* Earn 8 shop tokens per hour played\r\n* Acess to even more kits and stuff in the shop\r\n* Priority login if server pop limit is reached"
+					},
+					{
+						"title": "Gold",
+						"text": "By contributing $15 / month, you will get the following:\r\n* Earn 12 shop tokens per hour played\r\n* Access to all kits and stuff in the shop\r\n* Example: Ultimate Tek Crop Plot\r\n* Priority login if server pop limit is reached"
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "Basic Tips",
+				"imageurl": "",
+				"content": [
+					{
+						"title": "Getting a good start",
+						"text": "Playing Ark Ascended with an overhaul mod like Dino Overhaul is not easy!! So, if you are kinda new to this type of server, below are a few tips to get you started:\r\n\r\n* The fundamentals of survival still apply - gather, gather, tame, level, build, etc.\r\n* Take advantage of the [F3] daily kit to get some armor and tools\r\n* Try to get a few foundations and a bed down as soon as you can (focus on quick safety... you can find better base spots later)\r\n* Once you are able to place an Awesome Teleport in your base, you can corpse recover as long as you carry your tp remote (they can be crafted or purchased in the [F3] shop for 1 token)\r\n* Realize that a LOT of the dinos are waaaaay stronger than you during the early stages of the game, so you are going to die quite a bit\r\n* Craft the Awesome Spyglass as soon as you can - it will help you better judge the dinos to avoid\r\n* The ideal base spot is likely somewhere less than obvious... hunt around before you build your masterpiece\r\n* Play a lot and earn shop tokens while you play!!! You can buy cool stuff at the [F3] shop\r\n\r\nOnce you have your bearings and start to surviving for more than 10 minutes at a time, be sure to check the Dino Overhaul guide linked in the button below for an in-depth explanation of this very complex mod"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"text": "THG Discord",
+				"url": "https://discord.gg/emKUsaQwjF "
+			},
+			{
+				"text": "THG Website",
+				"url": "https://thorshammer.gameserverapp.net/"
+			},
+			{
+				"text": "Dino Overhaul Guide",
+				"url": "https://docs.google.com/spreadsheets/d/1VvQ-SoPEE85t5M5iwIdrnAEEyKlFvYopYFXUqg1ysqg/edit?gid=81847113#gid=81847113"
+			}
+		],
+		"version": 2
+	}
+}
